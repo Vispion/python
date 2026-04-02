@@ -5,7 +5,7 @@
 #Tuple = () Ordered and unchangeable. Duplicates OK. FASTER.
 
 
-fruits = ["apple", "orange", "banana", "coconut",]
+fruits = ("apple", "orange", "banana", "coconut" )
 
 #(Like functions that can be used within collections)
 #print(dir(fruits))
@@ -13,6 +13,8 @@ fruits = ["apple", "orange", "banana", "coconut",]
 #print(len(fruits))
 #print("apple" in fruits)
 
+
+# ----------Lists------------
 '''
 fruits[0] = "pineapple"   
 #replaces "apple" which is on index 0 with "pineapple".
@@ -28,15 +30,25 @@ fruits.append("dog")
 # Removes a value from the collection. Shows error when the value which has to be removed is not in collection.
 '''
 
-
-#fruits.insert(0, "pineapple")
-#fruits.sort()
+'''
+fruits.insert(3, "pineapple")
+# Inserts a particular value at a particular index
+'''
+#fruits.sort() 
 #fruits.reverse()
 #fruits.clear()
-#print(fruits.index("apple"))
-#print(fruits.count("pineapple"))
 
-print(fruits)
+'''
+print(fruits.index("coconut"))
+# Gives the index number as an output of a particular value.
+'''
+
+'''
+print(fruits.count("apple"))
+# Counts the number of value in a collection.
+'''
+
+#print(fruits)
 
 
 
@@ -47,8 +59,9 @@ print(fruits)
 #    print(fruit)'''
 
 
+#------------SETS--------------
 '''
-SETS
+
 #fruits.add("pineapple")
 #fruits.remove("apple")
 #fruits.pop()
@@ -56,8 +69,8 @@ SETS
 '''
 
 
-'''
-TUPLE
-#print(fruits.index("apple"))
+#--------TUPLE----------
+
+
+#print(fruits.index("coconut"))
 #print(fruits.count("coconut"))
-'''
